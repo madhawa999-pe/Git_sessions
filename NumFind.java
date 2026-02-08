@@ -14,6 +14,7 @@ public class NumFind {
 
         } else {
             System.out.println(num + " is Odd");
+            System.out.println("ODD");
         }
 
         sc.close();
