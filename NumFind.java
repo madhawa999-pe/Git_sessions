@@ -10,7 +10,8 @@ public class NumFind {
 
         if (num % 2 == 0) {
             System.out.println(num + " is Even");
-            
+            System.out.println("Even");
+
         } else {
             System.out.println(num + " is Odd");
         }
