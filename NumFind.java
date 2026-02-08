@@ -9,7 +9,7 @@ public class NumFind {
         int num = sc.nextInt();
 
         if (num % 2 == 0) {
-            System.out.println(num + " is Even");
+            System.out.println(num + " is Even sdsjdkj");
             System.out.println("Even");
             System.out.println("This is a even number");
 
