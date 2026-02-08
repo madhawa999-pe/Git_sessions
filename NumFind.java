@@ -11,11 +11,13 @@ public class NumFind {
         if (num % 2 == 0) {
             System.out.println(num + " is Even");
             System.out.println("Even");
+            System.out.println("This is a even number");
 
         } else {
             System.out.println(num + " is Odd");
             System.out.println("ODD");
         }
+
 
         sc.close();
     }
